@@ -1,0 +1,31 @@
+:root {
+  // colors
+  --c-white: #ffffff;
+  --c-black: #000000;
+  --c-grey-950: #111517;
+  --c-grey-400: #808080;
+  --c-grey-350: #979797;
+  --c-grey-300: #b2b2b2;
+  --c-grey-250: #c4c4c4;
+  --c-grey-050: #fcfcfc;
+  --c-blue-950: #202c36;
+  --c-blue-900: #2b3844;
+
+  // type
+  --ff-nunito-sans: "Nunito Sans", sans-serif;
+
+  --fw-300: 300;
+  --fw-600: 600;
+  --fw-800: 800;
+
+  --lh-1350: 1.35;
+  --lh-1375: 1.375;
+  --lh-1450: 1.45;
+  --lh-2000: 2;
+  --lh-2250: 2.25;
+
+  --ls-0: 0;
+
+  // root styles
+  font-family: var(--ff-nunito-sans);
+}
