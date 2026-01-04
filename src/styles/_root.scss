@@ -1,5 +1,5 @@
 :root {
-  // colors
+  /* custom properties */
   --c-white: #ffffff;
   --c-black: #000000;
   --c-grey-950: #111517;
@@ -11,12 +11,21 @@
   --c-blue-950: #202c36;
   --c-blue-900: #2b3844;
 
-  // type
   --ff-nunito-sans: "Nunito Sans", sans-serif;
 
   --fw-300: 300;
+  --fw-400: 400;
   --fw-600: 600;
   --fw-800: 800;
+
+  --fs-14-14-24: clamp(0.875rem, 0.1607rem + 1.4881vw, 1.5rem); // logo
+  --fs-12-12-16: clamp(0.75rem, 0.4643rem + 0.5952vw, 1rem); // theme toggler
+  --fs-24-32-32: clamp(1.5rem, 1.0229rem + 2.0356vw, 2rem); // page country title
+  --fs-14-16-16: clamp(0.875rem, 0.7557rem + 0.5089vw, 1rem); // back button & page country text
+  --fs-12-14-14: clamp(0.75rem, 0.6307rem + 0.5089vw, 0.875rem); // searchbar & dropdown & bordered countries tag
+  --fs-18-18-18: 1.125rem; // card title
+  --fs-16-16-16: 1rem; // bordered countries title
+  --fs-14-14-14: 0.875rem; // card text
 
   --lh-1350: 1.35;
   --lh-1375: 1.375;
@@ -26,6 +35,7 @@
 
   --ls-0: 0;
 
-  // root styles
+  /* root styles */
   font-family: var(--ff-nunito-sans);
+  letter-spacing: var(--ls-0);
 }
